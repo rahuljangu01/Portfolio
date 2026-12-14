@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QA Test Suites &amp; Defect Log | Rahul Jangu</title>
+    <meta name="description" content="Compiled Manual Test Cases, API Test Scenarios, and Defect Reports by Rahul Jangu across DM-Lace Surat, LPU Coin, and LPU Neural Hub.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Rahul<span>.</span>QA <span class="nav-qa-pill">SUITE v2.6</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#home">Portfolio</a></li>
+            <li><a href="index.html#experience">OptigoApps</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="test-cases.html" class="active">Test Suites</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button type="button" class="icon-nav-btn" id="exportCsvBtn" title="Download Test Cases CSV">
+                <i class="fas fa-file-csv"></i>
+                <span class="nav-btn-label">Export CSV</span>
+            </button>
+            <button type="button" class="icon-nav-btn" id="themeToggle" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">
+                <i class="fas fa-sun"></i>
+            </button>
+            <button type="button" class="hamburger" id="hamburger" aria-label="Toggle Navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- QA Suite Header -->
+    <header class="qa-page-hero">
+        <div class="container">
+            <div class="qa-breadcrumb">
+                <a href="index.html"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+                <span class="mono-id">/qa-repository/test-suites</span>
+            </div>
+            <div class="qa-page-head">
+                <div>
+                    <span class="hero-status"><span class="live-dot"></span> QA Test Repository • Compiled &amp; Executed</span>
+                    <h1>Compiled <span class="highlight">Test Cases &amp; Defect Log</span></h1>
+                    <p>Structured manual, functional, UI/responsive, boundary, and Postman API test cases executed across my live portfolio projects — plus real documented defects.</p>
+                </div>
+                <div class="qa-summary-grid" id="suiteSummaryGrid">
+                    <div class="qa-kpi">
+                        <span class="kpi-num" id="kpiTotal">24</span>
+                        <span class="kpi-label">Total Test Cases</span>
+                    </div>
+                    <div class="qa-kpi kpi-pass">
+                        <span class="kpi-num" id="kpiPass">17</span>
+                        <span class="kpi-label">Passed</span>
+                    </div>
+                    <div class="qa-kpi kpi-fail">
+                        <span class="kpi-num" id="kpiFail">6</span>
+                        <span class="kpi-label">Failed (Bugs)</span>
+                    </div>
+                    <div class="qa-kpi kpi-block">
+                        <span class="kpi-num" id="kpiBlocked">1</span>
+                        <span class="kpi-label">Blocked (Auth)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Test Suite Workspace -->
+    <main class="section qa-workspace-section">
+        <div class="container">
+            <!-- View Switcher: Test Cases vs Defect Log -->
+            <div class="qa-tabs" role="tablist">
+                <button type="button" class="qa-tab-btn active" data-suite-view="cases-view" role="tab" aria-selected="true">
+                    <i class="fas fa-table"></i> All Test Cases (<span id="casesTabCount">24</span>)
+                </button>
+                <button type="button" class="qa-tab-btn" data-suite-view="defects-view" role="tab" aria-selected="false">
+                    <i class="fas fa-bug"></i> Live Defect Log (<span id="defectsTabCount">9</span>)
+                </button>
+            </div>
+
+            <!-- Filter & Search Controls -->
+            <div class="suite-controls">
+                <div class="suite-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="suiteSearchInput" placeholder="Search by Test ID, Bug ID, scenario, module, or keyword...">
+                </div>
+                <div class="suite-selects">
+                    <select id="projectFilterSelect" aria-label="Filter by Project">
+                        <option value="all">All Projects</option>
+                        <option value="dmlace">DM-Lace Surat</option>
+                        <option value="lpucoin">LPU Coin</option>
+                        <option value="neuralhub">LPU Neural Hub</option>
+                    </select>
+                    <select id="typeFilterSelect" aria-label="Filter by Type">
+                        <option value="all">All Types / Severities</option>
+                        <option value="Functional">Functional</option>
+                        <option value="Negative">Negative</option>
+                        <option value="UI">UI / Responsive</option>
+                        <option value="Boundary">Boundary (BVA)</option>
+                        <option value="API">API (Postman)</option>
+                    </select>
+                    <select id="statusFilterSelect" aria-label="Filter by Status">
+                        <option value="all">All Statuses</option>
+                        <option value="PASS">PASS</option>
+                        <option value="FAIL">FAIL</option>
+                        <option value="BLOCKED">BLOCKED</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Panel 1: Test Cases Table -->
+            <section class="qa-panel active" id="cases-view">
+                <div class="artifact-card table-wrapper">
+                    <div class="tc-toolbar">
+                        <div class="tc-summary" id="suiteFilterCount">Showing 24 of 24 test cases</div>
+                        <button type="button" class="quick-pill" id="resetFiltersBtn"><i class="fas fa-rotate-left"></i> Reset Filters</button>
+                    </div>
+                    <table class="qa-table suite-table">
+                        <thead>
+                            <tr>
+                                <th>Test ID</th>
+                                <th>Project</th>
+                                <th>Module</th>
+                                <th>Test Scenario</th>
+                                <th>Type</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="allTestCasesBody"></tbody>
+                    </table>
+                    <div class="empty-state" id="casesEmptyState" style="display:none;">
+                        <i class="fas fa-filter"></i>
+                        <p>No test cases match your current search or filter.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Panel 2: Live Defect Log -->
+            <section class="qa-panel" id="defects-view">
+                <div class="defects-grid" id="defectCardsGrid"></div>
+                <div class="empty-state" id="defectsEmptyState" style="display:none;">
+                    <i class="fas fa-bug-slash"></i>
+                    <p>No defects match your current search or project filter.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Test Case Detail Modal -->
+    <div class="modal-backdrop" id="tcDetailModal" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-card">
+            <button type="button" class="modal-close" data-close-modal="tcDetailModal" aria-label="Close modal"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <div class="badge-group" style="margin-bottom:8px;">
+                    <span class="mono-id" id="tcModalId">TC_01</span>
+                    <span class="status-pill" id="tcModalStatus">PASS</span>
+                    <span class="qa-badge prio-high" id="tcModalPriority">P1</span>
+                </div>
+                <h3 id="tcModalTitle">Test Scenario</h3>
+                <p id="tcModalMeta" class="modal-sub"></p>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h4><i class="fas fa-list-ol"></i> Pre-conditions</h4>
+                    <p id="tcModalPre"></p>
+                </div>
+                <div class="modal-section">
+                    <h4><i class="fas fa-shoe-prints"></i> Test Steps &amp; Test Data</h4>
+                    <ol id="tcModalSteps"></ol>
+                </div>
+                <div class="modal-section">
+                    <h4><i class="fas fa-check-double"></i> Expected Result</h4>
+                    <p id="tcModalExpected" class="result-expected"></p>
+                </div>
+                <div class="modal-section">
+                    <h4><i class="fas fa-clipboard-list"></i> Actual Observed Result</h4>
+                    <p id="tcModalActual"></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-small" id="copyTcMdBtn"><i class="fas fa-copy"></i> Copy Test Case</button>
+                <button type="button" class="btn-small btn-outline" data-close-modal="tcDetailModal">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">Rahul<span>.</span>QA</div>
+            <p>Software Tester @ OptigoApps | Manual Testing, Test Case Design &amp; Quality Assurance</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rahul Jangu. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="test-cases.js"></script>
+</body>
+</html>
