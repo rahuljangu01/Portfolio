@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // 1. Typed Text Effect
     const typedText = document.querySelector('.typed-text');
-    const textArray = ['Websites.', 'Web Applications.', 'UI/UX Designs.', 'Software Solutions.'];
+    const textArray = ['Manual Software Testing.', 'Test Case Design & QA.', 'API & Regression Testing.', 'Quality Assurance.'];
     let textIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
