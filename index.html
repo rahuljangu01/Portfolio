@@ -4,25 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rahul Jangu | Software Tester & QA Portfolio</title>
+    <meta name="description" content="Portfolio of Rahul Jangu — Software Tester at OptigoApps specializing in Manual Testing, Test Case Design, Bug Reporting, Postman API Testing, and Quality Assurance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Top Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
     <!-- Custom Cursor -->
     <div class="custom-cursor"></div>
     <div class="cursor-follower"></div>
 
     <!-- Navbar -->
     <nav class="navbar">
-        <div class="logo">Portfolio<span>.</span></div>
+        <div class="logo">Rahul<span>.</span>QA</div>
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#skills">Skills</a></li>
+            <li><a href="#qa-showcase">QA Work</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#certifications">Credentials</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
         <div class="hamburger">
@@ -40,15 +48,24 @@
         
         <div class="container hero-container">
             <div class="hero-content">
-                <span class="hero-badge fade-in delay-1"><i class="fas fa-bug-slash"></i> Software Tester &amp; QA Engineer</span>
+                <div class="hero-status fade-in delay-1">
+                    <span class="live-dot"></span>
+                    <span>Software Tester @ <strong>OptigoApps</strong></span>
+                </div>
                 <h1 class="fade-in delay-1">Hi, I'm <span class="highlight">Rahul Jangu</span></h1>
-                <p class="fade-in delay-2">I specialize in <span class="typed-text"></span></p>
+                <p class="fade-in delay-2">I ensure quality through <span class="typed-text"></span></p>
                 
-                <p class="hero-desc fade-in delay-3">Motivated and detail-oriented MCA graduate and Software Tester focused on manual testing, test case design, bug reporting, API testing, and SDLC/STLC processes to deliver high-quality software products.</p>
+                <p class="hero-desc fade-in delay-3">Motivated and detail-oriented MCA graduate and Software Tester focused on manual testing, test case design, defect reporting, Postman API testing, and SDLC/STLC processes to deliver reliable, bug-free digital products.</p>
                 
                 <div class="hero-btns fade-in delay-4">
-                    <a href="#projects" class="btn">View QA Projects</a>
-                    <a href="#contact" class="btn btn-outline">Hire Me</a>
+                    <a href="#qa-showcase" class="btn"><i class="fas fa-clipboard-check"></i> Explore QA Work</a>
+                    <a href="#projects" class="btn btn-outline"><i class="fas fa-folder-open"></i> Tested Projects</a>
+                </div>
+
+                <div class="hero-quick-links fade-in delay-4">
+                    <a href="https://github.com/rahuljangu01" target="_blank" rel="noopener noreferrer" class="quick-pill"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="https://www.linkedin.com/in/rahuljangu/" target="_blank" rel="noopener noreferrer" class="quick-pill"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                    <button type="button" class="quick-pill copy-email-btn" data-email="rahuljangu621@gmail.com"><i class="fas fa-copy"></i> Copy Email</button>
                 </div>
             </div>
 
@@ -58,12 +75,20 @@
                         <img src="rahul.png" alt="Rahul Jangu" class="profile-photo">
                     </div>
                     <div class="profile-ring"></div>
+                    <div class="floating-qa-card card-top">
+                        <i class="fas fa-check-circle"></i>
+                        <span>50+ Test Cases</span>
+                    </div>
+                    <div class="floating-qa-card card-bottom">
+                        <i class="fas fa-bug"></i>
+                        <span>JIRA • Postman • SQL</span>
+                    </div>
                 </div>
             </div>
         </div>
 
         <div class="scroll-down">
-            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+            <a href="#about" aria-label="Scroll to About"><i class="fas fa-chevron-down"></i></a>
         </div>
     </section>
 
@@ -78,14 +103,14 @@
                     </div>
                 </div>
                 <div class="about-text slide-in-right">
-                    <h3>Software Tester &amp; Quality Assurance</h3>
-                    <p>I am a motivated and detail-oriented MCA graduate and Software Tester currently working at <strong>OptigoApps</strong>, with a strong focus on manual testing and quality assurance.</p>
-                    <p>Skilled in test case design, functional, UI, regression, integration, and UAT testing, structured bug reporting, Postman API testing, and SDLC/STLC &amp; Agile/Scrum processes. My goal is to identify edge-case defects early and ensure smooth, reliable user experiences.</p>
+                    <h3>Software Tester &amp; Quality Assurance Engineer</h3>
+                    <p>I am a motivated and detail-oriented MCA graduate currently working as a <strong>Software Tester at OptigoApps (by Orail)</strong>, where I focus on manual software testing and quality assurance.</p>
+                    <p>With hands-on experience in test case design, functional, UI, regression, integration, and UAT testing, along with <strong>JIRA, Postman (API Testing), MantisBT, MySQL, and MongoDB</strong>, I bridge the gap between developers and end-users to ship high-quality web and application experiences.</p>
                     
                     <div class="about-details">
+                        <p><strong><i class="fas fa-building"></i> Current Company:</strong> OptigoApps (Surat, Gujarat)</p>
                         <p><strong><i class="fas fa-envelope"></i> Email:</strong> rahuljangu621@gmail.com</p>
                         <p><strong><i class="fas fa-phone"></i> Phone:</strong> +91-7357106210</p>
-                        <p><strong><i class="fas fa-briefcase"></i> Current Role:</strong> Software Tester – OptigoApps</p>
                         <p><strong><i class="fas fa-graduation-cap"></i> Education:</strong> MCA (2024–2026) | LPU, Punjab</p>
                     </div>
 
@@ -96,11 +121,11 @@
                         </div>
                         <div class="stat-item">
                             <span class="counter" data-count="3">0</span><span class="plus">+</span>
-                            <p>Tested Live Projects</p>
+                            <p>End-to-End QA Projects</p>
                         </div>
                         <div class="stat-item">
                             <span class="counter" data-count="4">0</span><span class="plus">+</span>
-                            <p>Browsers &amp; Platforms</p>
+                            <p>Browsers &amp; Devices Tested</p>
                         </div>
                     </div>
                 </div>
@@ -108,19 +133,63 @@
         </div>
     </section>
 
-    <!-- Experience & Education Timeline Section -->
+    <!-- Current Company & Experience Section -->
     <section id="experience" class="section">
         <div class="container">
             <h2 class="section-title">Experience &amp; Education</h2>
+
+            <!-- Current Company Spotlight Card -->
+            <div class="company-spotlight fade-in">
+                <div class="spotlight-header">
+                    <div class="spotlight-brand">
+                        <div class="company-icon"><i class="fas fa-gem"></i></div>
+                        <div>
+                            <span class="spotlight-badge"><i class="fas fa-circle"></i> Current Organization</span>
+                            <h3>OptigoApps <span class="company-parent">(by Orail)</span></h3>
+                            <p class="company-subtitle">Cloud-Based ERP, CRM &amp; E-Commerce Platform for the Diamond &amp; Jewellery Industry • Surat, Gujarat</p>
+                        </div>
+                    </div>
+                    <div class="spotlight-meta">
+                        <span class="role-pill">Software Tester</span>
+                        <span class="duration-text"><i class="fas fa-calendar-alt"></i> 1 July 2026 – Present</span>
+                    </div>
+                </div>
+
+                <div class="spotlight-body">
+                    <div class="spotlight-col">
+                        <h4><i class="fas fa-info-circle"></i> About OptigoApps</h4>
+                        <p>OptigoApps develops ready-to-use cloud ERP, CRM, B2B/B2C web portals, and mobile applications (such as ExpressApp and Icatalog) that streamline jewellery manufacturing, trading, retail inventory, billing, and real-time order workflows.</p>
+                    </div>
+                    <div class="spotlight-col">
+                        <h4><i class="fas fa-check-double"></i> My Role &amp; QA Focus</h4>
+                        <ul class="spotlight-list">
+                            <li>Executing manual software testing and quality assurance across enterprise web and application modules.</li>
+                            <li>Designing and executing functional, UI, integration, and regression test cases to ensure release stability.</li>
+                            <li>Identifying, documenting, and verifying defects with structured reproduction steps across SDLC/STLC cycles.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="spotlight-tags">
+                    <span>Manual Software Testing</span>
+                    <span>Quality Assurance</span>
+                    <span>Cloud ERP &amp; CRM Workflows</span>
+                    <span>B2B / B2C Web &amp; App QA</span>
+                    <span>Regression &amp; UI Testing</span>
+                    <a href="https://www.optigoapps.com" target="_blank" rel="noopener noreferrer" class="company-link">Visit OptigoApps <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+
+            <!-- Timeline -->
             <div class="timeline">
                 <div class="timeline-item slide-in-left">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <span class="timeline-tag">Experience</span>
+                        <span class="timeline-tag">Professional Experience</span>
                         <span class="date"><i class="fas fa-calendar-alt"></i> 1 July 2026 – Present</span>
                         <h3>Software Tester</h3>
-                        <h4>OptigoApps</h4>
-                        <p>Conducting manual software testing and quality assurance across web and application workflows, executing functional and regression test cases, and maintaining structured defect reports.</p>
+                        <h4>OptigoApps • Surat, Gujarat</h4>
+                        <p>Manual software testing and quality assurance for cloud ERP, CRM, and digital commerce software modules.</p>
                     </div>
                 </div>
                 <div class="timeline-item slide-in-right">
@@ -130,7 +199,7 @@
                         <span class="date"><i class="fas fa-calendar-alt"></i> Aug 2024 – May 2026</span>
                         <h3>Master of Computer Applications (MCA)</h3>
                         <h4>Lovely Professional University, Phagwara, Punjab</h4>
-                        <p>Completed MCA with <strong>CGPA: 7.49</strong>. Focused on software engineering, manual &amp; API testing, database systems, and full-stack web applications.</p>
+                        <p>Graduated with <strong>CGPA: 7.49</strong>. Specialized in software engineering, manual &amp; API testing, database management, and modern full-stack web applications.</p>
                     </div>
                 </div>
                 <div class="timeline-item slide-in-left">
@@ -140,7 +209,7 @@
                         <span class="date"><i class="fas fa-calendar-alt"></i> Aug 2021 – Jul 2024</span>
                         <h3>Bachelor of Computer Applications (BCA)</h3>
                         <h4>Bhagwant University, Ajmer, Rajasthan</h4>
-                        <p>Completed BCA with <strong>CGPA: 7.99</strong>. Built a strong foundation in programming, web technologies, databases, and software development concepts.</p>
+                        <p>Graduated with <strong>CGPA: 7.99</strong>. Built core expertise in programming fundamentals, relational databases, web design, and software development.</p>
                     </div>
                 </div>
                 <div class="timeline-item slide-in-right">
@@ -160,11 +229,32 @@
     <!-- Skills Section -->
     <section id="skills" class="section bg-light">
         <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
+            <h2 class="section-title">Technical Skills &amp; QA Stack</h2>
+
+            <!-- STLC Process Strip -->
+            <div class="stlc-strip fade-in">
+                <div class="stlc-header">
+                    <span><i class="fas fa-sync-alt"></i> My STLC Workflow</span>
+                </div>
+                <div class="stlc-steps">
+                    <div class="stlc-step"><span>01</span> Requirement Analysis</div>
+                    <div class="stlc-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="stlc-step"><span>02</span> Test Planning</div>
+                    <div class="stlc-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="stlc-step"><span>03</span> Test Case Design</div>
+                    <div class="stlc-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="stlc-step"><span>04</span> Environment Setup</div>
+                    <div class="stlc-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="stlc-step"><span>05</span> Execution &amp; Bug Log</div>
+                    <div class="stlc-arrow"><i class="fas fa-chevron-right"></i></div>
+                    <div class="stlc-step"><span>06</span> Regression &amp; Closure</div>
+                </div>
+            </div>
+
             <div class="skills-grid">
                 <div class="skill-card">
                     <i class="fas fa-vial"></i>
-                    <h3>Testing &amp; QA</h3>
+                    <h3>Core Testing</h3>
                     <p class="skill-items">Manual Testing, Test Case Design, Bug Reporting, Regression Testing, UAT</p>
                 </div>
                 <div class="skill-card">
@@ -174,7 +264,7 @@
                 </div>
                 <div class="skill-card">
                     <i class="fas fa-tools"></i>
-                    <h3>QA Tools</h3>
+                    <h3>QA &amp; Bug Tools</h3>
                     <p class="skill-items">JIRA, Postman (API Testing), MantisBT</p>
                 </div>
                 <div class="skill-card">
@@ -189,7 +279,7 @@
                 </div>
                 <div class="skill-card">
                     <i class="fab fa-react"></i>
-                    <h3>Frontend</h3>
+                    <h3>Frontend Tech</h3>
                     <p class="skill-items">HTML5, CSS3, JavaScript, React.js</p>
                 </div>
                 <div class="skill-card">
@@ -206,8 +296,144 @@
         </div>
     </section>
 
+    <!-- Interactive QA Artifacts Showcase -->
+    <section id="qa-showcase" class="section">
+        <div class="container">
+            <h2 class="section-title">QA Artifacts Showcase</h2>
+            <p class="section-subtitle">Interactive examples of how I structure bug reports, test cases, and Postman API validations.</p>
+
+            <div class="qa-tabs">
+                <button type="button" class="qa-tab-btn active" data-tab="bug-report"><i class="fas fa-bug"></i> Sample Bug Report</button>
+                <button type="button" class="qa-tab-btn" data-tab="test-cases"><i class="fas fa-list-check"></i> Test Case Matrix</button>
+                <button type="button" class="qa-tab-btn" data-tab="api-testing"><i class="fas fa-network-wired"></i> Postman API Check</button>
+            </div>
+
+            <!-- Tab 1: Bug Report -->
+            <div class="qa-panel active" id="bug-report">
+                <div class="artifact-card">
+                    <div class="artifact-top">
+                        <div>
+                            <span class="mono-id">BUG-LPU-042</span>
+                            <h3>Duplicate transaction entry triggered on rapid double-click during QR payment</h3>
+                        </div>
+                        <div class="badge-group">
+                            <span class="qa-badge sev-high">Severity: High</span>
+                            <span class="qa-badge prio-high">Priority: P1</span>
+                            <span class="qa-badge status-closed">Verified &amp; Closed</span>
+                        </div>
+                    </div>
+                    <div class="artifact-meta">
+                        <span><i class="fas fa-layer-group"></i> Module: LPU Coin – Wallet Payment</span>
+                        <span><i class="fas fa-desktop"></i> Env: Chrome 124 / Windows 11 &amp; Android</span>
+                        <span><i class="fas fa-tools"></i> Logged in: JIRA</span>
+                    </div>
+                    <div class="artifact-grid">
+                        <div class="artifact-block">
+                            <h4>Steps to Reproduce</h4>
+                            <ol>
+                                <li>Log in with a valid student account having balance &ge; 500 coins.</li>
+                                <li>Navigate to <strong>QR Payment</strong> and enter amount <code>100</code>.</li>
+                                <li>Click the <strong>Pay Now</strong> button twice rapidly before loader appears.</li>
+                            </ol>
+                        </div>
+                        <div class="artifact-block">
+                            <h4>Expected vs Actual Result</h4>
+                            <p class="result-expected"><strong>Expected:</strong> Pay Now button disables immediately on first click; only 1 debit transaction of 100 coins is processed.</p>
+                            <p class="result-actual"><strong>Actual:</strong> Two concurrent <code>POST /api/payment</code> calls fired, deducting 200 coins and creating duplicate ledger entries.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Test Case Matrix -->
+            <div class="qa-panel" id="test-cases">
+                <div class="artifact-card table-wrapper">
+                    <table class="qa-table">
+                        <thead>
+                            <tr>
+                                <th>Test ID</th>
+                                <th>Scenario</th>
+                                <th>Test Data / Steps</th>
+                                <th>Expected Result</th>
+                                <th>Type</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="mono-id">TC_TT_01</td>
+                                <td>Valid Slot Allocation</td>
+                                <td>Assign faculty &amp; room to free slot <code>10:00–11:00</code></td>
+                                <td>Schedule saved &amp; reflected on live analytics dashboard</td>
+                                <td>Functional</td>
+                                <td><span class="status-pill pass">PASS</span></td>
+                            </tr>
+                            <tr>
+                                <td class="mono-id">TC_TT_02</td>
+                                <td>Room Clash Detection</td>
+                                <td>Assign same room to 2 batches at <code>10:00–11:00</code></td>
+                                <td>System blocks save &amp; displays room conflict alert</td>
+                                <td>Negative</td>
+                                <td><span class="status-pill pass">PASS</span></td>
+                            </tr>
+                            <tr>
+                                <td class="mono-id">TC_UI_03</td>
+                                <td>Responsive Catalog View</td>
+                                <td>Open DM-Lace gallery on <code>375px</code> mobile &amp; Safari</td>
+                                <td>No horizontal overflow; images scale cleanly in grid</td>
+                                <td>UI / Cross-Browser</td>
+                                <td><span class="status-pill pass">PASS</span></td>
+                            </tr>
+                            <tr>
+                                <td class="mono-id">TC_PAY_04</td>
+                                <td>Boundary Amount Check</td>
+                                <td>Enter wallet transfer amount <code>0</code> and <code>-50</code></td>
+                                <td>Validation error shown; API call not triggered</td>
+                                <td>Boundary (BVA)</td>
+                                <td><span class="status-pill pass">PASS</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Tab 3: API Testing -->
+            <div class="qa-panel" id="api-testing">
+                <div class="artifact-card">
+                    <div class="api-grid">
+                        <div class="api-request">
+                            <div class="api-endpoint">
+                                <span class="http-method post">POST</span>
+                                <code class="mono-id">/api/v1/wallet/transfer</code>
+                            </div>
+                            <h4>Request Headers &amp; Body</h4>
+                            <pre class="code-box">{
+  "Authorization": "Bearer &lt;valid_jwt_token&gt;",
+  "Content-Type": "application/json",
+  "body": {
+    "receiverId": "STU_2026_091",
+    "amount": 150,
+    "currency": "LPU_COIN"
+  }
+}</pre>
+                        </div>
+                        <div class="api-checks">
+                            <h4>Postman Assertions Verified</h4>
+                            <ul class="api-check-list">
+                                <li><span class="code-tag ok">200 OK</span> Valid JWT + sufficient balance updates sender &amp; receiver balances atomically.</li>
+                                <li><span class="code-tag warn">400 Bad Request</span> Rejects negative/zero amount or missing <code>receiverId</code> with clear JSON error.</li>
+                                <li><span class="code-tag err">401 Unauthorized</span> Blocks request when JWT token is missing or expired.</li>
+                                <li><span class="code-tag info">&lt; 300ms</span> Verified response time SLA and MongoDB ledger persistence.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Projects Section -->
-    <section id="projects" class="section">
+    <section id="projects" class="section bg-light">
         <div class="container">
             <h2 class="section-title">QA &amp; Tested Projects</h2>
             <div class="projects-grid">
@@ -230,7 +456,7 @@
                             <li>Documented UI defects and verified fixes with the development build, maintaining a defect log throughout the release cycle.</li>
                         </ul>
                         <div class="project-tags">
-                            <span>React.js</span><span>JavaScript</span><span>CSS3</span><span>Git</span><span>Vercel</span><span>UI QA</span>
+                            <span>React.js</span><span>JavaScript</span><span>CSS3</span><span>Git</span><span>Vercel</span><span>Cross-Browser QA</span>
                         </div>
                         <div class="project-links-bottom">
                             <a href="https://dm-lace.vercel.app" class="btn-small" target="_blank" rel="noopener noreferrer">Live Demo</a>
@@ -298,7 +524,7 @@
     </section>
 
     <!-- Certifications & Achievements Section -->
-    <section id="certifications" class="section bg-light">
+    <section id="certifications" class="section">
         <div class="container">
             <h2 class="section-title">Certifications &amp; Achievements</h2>
             <div class="credentials-grid">
@@ -336,34 +562,35 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section">
+    <section id="contact" class="section bg-light">
         <div class="container">
             <h2 class="section-title">Let's Work Together</h2>
             <div class="contact-content">
                 
                 <div class="contact-info slide-in-left">
                     <h3>Get In Touch</h3>
-                    <p>Looking for a detail-oriented Manual Software Tester or QA Engineer? Feel free to reach out, and I'll get back to you as soon as possible!</p>
+                    <p>Looking for a detail-oriented Manual Software Tester or QA Engineer? Reach out directly via email, phone, or LinkedIn!</p>
                     
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
-                        <div>
+                        <div class="contact-item-body">
                             <h4>Email</h4>
                             <p><a href="mailto:rahuljangu621@gmail.com">rahuljangu621@gmail.com</a></p>
                         </div>
+                        <button type="button" class="icon-copy-btn copy-email-btn" data-email="rahuljangu621@gmail.com" title="Copy Email"><i class="fas fa-copy"></i></button>
                     </div>
                     <div class="contact-item">
                         <i class="fas fa-phone"></i>
-                        <div>
+                        <div class="contact-item-body">
                             <h4>Phone</h4>
                             <p><a href="tel:+917357106210">+91-7357106210</a></p>
                         </div>
                     </div>
                     <div class="contact-item">
-                        <i class="fas fa-briefcase"></i>
-                        <div>
-                            <h4>Role</h4>
-                            <p>Software Tester – OptigoApps</p>
+                        <i class="fas fa-building"></i>
+                        <div class="contact-item-body">
+                            <h4>Current Organization</h4>
+                            <p>Software Tester – OptigoApps (Surat, Gujarat)</p>
                         </div>
                     </div>
                     <div class="social-links">
@@ -410,8 +637,8 @@
 
     <footer>
         <div class="footer-content">
-            <div class="logo">Rahul Jangu<span>.</span></div>
-            <p>Software Tester | Manual Testing, API Testing &amp; Quality Assurance</p>
+            <div class="logo">Rahul<span>.</span>QA</div>
+            <p>Software Tester @ OptigoApps | Manual Testing, API Testing &amp; Quality Assurance</p>
             <div class="footer-social">
                 <a href="https://github.com/rahuljangu01" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
                 <a href="https://www.linkedin.com/in/rahuljangu/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
@@ -422,6 +649,14 @@
             <p>&copy; 2026 Rahul Jangu. All Rights Reserved.</p>
         </div>
     </footer>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
 
     <script src="script.js"></script>
 </body>
