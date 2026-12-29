@@ -1745,3 +1745,118 @@ html, body {
 @media (max-width: 767px) {
     .roadmap-card { padding: 1.25rem; }
 }
+
+/* =========================================================
+   ULTRA-CLEAN MINIMAL NAVBAR (Executive Floating Pill)
+   ========================================================= */
+@media (min-width: 1025px) {
+    .navbar {
+        top: 18px;
+        width: min(960px, calc(100% - 48px));
+        border-radius: 999px;
+        padding: 0.56rem 0.7rem 0.56rem 1.55rem;
+        background: rgba(14, 16, 22, 0.80);
+        backdrop-filter: blur(22px) saturate(160%);
+        -webkit-backdrop-filter: blur(22px) saturate(160%);
+        border: 1px solid rgba(255, 255, 255, 0.11);
+        box-shadow:
+            0 16px 40px -16px rgba(0, 0, 0, 0.78),
+            inset 0 1px 0 rgba(255, 255, 255, 0.10);
+    }
+    [data-theme="light"] .navbar {
+        background: rgba(255, 255, 255, 0.86);
+        border-color: rgba(24, 24, 27, 0.10);
+        box-shadow:
+            0 14px 32px -16px rgba(24, 24, 27, 0.16),
+            inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+    .navbar.scrolled {
+        top: 12px;
+        padding: 0.5rem 0.65rem 0.5rem 1.45rem;
+    }
+    .nav-links {
+        gap: 1.65rem;
+    }
+    .nav-links a {
+        position: relative;
+        padding: 0.42rem 0.15rem;
+        border-radius: 0;
+        background: transparent !important;
+        box-shadow: none !important;
+        color: var(--text-muted);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 0.9rem;
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        transition: color 0.22s ease;
+    }
+    .nav-links a::after {
+        display: block !important;
+        content: '';
+        position: absolute;
+        left: 50%;
+        bottom: -2px;
+        width: 0;
+        height: 2px;
+        border-radius: 999px;
+        transform: translateX(-50%);
+        background: var(--primary-color);
+        transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+        color: var(--white) !important;
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+        width: 100%;
+    }
+}
+
+.logo {
+    font-family: var(--mono);
+    font-size: 1.18rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+.nav-actions {
+    gap: 8px;
+}
+.nav-resume-cta {
+    background: var(--gradient-btn) !important;
+    color: #0b0c10 !important;
+    border: none !important;
+    border-radius: 999px !important;
+    padding: 0.56rem 1.2rem !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
+    box-shadow: 0 6px 18px -6px rgba(245, 158, 11, 0.48) !important;
+}
+[data-theme="light"] .nav-resume-cta {
+    color: #ffffff !important;
+    box-shadow: 0 6px 16px -6px rgba(24, 24, 27, 0.35) !important;
+}
+.nav-resume-cta:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px -6px rgba(245, 158, 11, 0.65) !important;
+}
+.nav-theme-btn {
+    width: 38px;
+    height: 38px;
+    padding: 0 !important;
+    justify-content: center;
+    border-radius: 999px !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid var(--border-subtle) !important;
+    color: var(--text-light) !important;
+}
+.nav-theme-btn:hover {
+    border-color: var(--primary-color) !important;
+    color: var(--primary-color) !important;
+}
+[data-theme="light"] .nav-theme-btn {
+    background: rgba(24, 24, 27, 0.04) !important;
+}
