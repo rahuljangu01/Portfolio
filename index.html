@@ -5,10 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rahul Jangu | Software Tester & QA Engineer Portfolio</title>
     <meta name="description" content="Portfolio of Rahul Jangu — Software Tester at OptigoApps specializing in Manual Testing, Test Case Design, Bug Reporting, Postman API Testing, MySQL, and Quality Assurance.">
+    <meta property="og:title" content="Rahul Jangu | Software Tester &amp; QA Engineer Portfolio">
+    <meta property="og:description" content="Manual QA, Postman API Testing, SQL Verification, Interactive 3D QA Playbook, and 24 Compiled Test Cases across live production-style projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://rahuljangu.netlify.app/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0d' stroke='%23f59e0b' stroke-width='3'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='monospace' font-size='26' font-weight='700' fill='%23f59e0b'%3ERQ%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-3d.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -27,6 +33,7 @@
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#skills">Skills</a></li>
+            <li><a href="#coding-book">Playbook</a></li>
             <li><a href="#qa-showcase">QA Lab</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="test-cases.html" class="nav-highlight-link"><i class="fas fa-vial"></i> Test Suites</a></li>
@@ -63,7 +70,7 @@
                 <h1 class="fade-in delay-1">Hi, I'm <span class="highlight">Rahul Jangu</span></h1>
                 <p class="hero-typed-line fade-in delay-2">I ensure quality through <span class="typed-text"></span></p>
                 
-                <p class="hero-desc fade-in delay-3">Motivated and detail-oriented MCA graduate and Software Tester focused on manual testing, test case design, defect reporting, Postman API testing, and SDLC/STLC processes to deliver reliable, bug-free software products.</p>
+                <p class="hero-desc fade-in delay-3">Motivated and detail-oriented MCA graduate and Software Tester focused on manual testing, test case design, defect reporting, Postman API testing, and SDLC/STLC processes to deliver reliable, high-quality software products.</p>
                 
                 <div class="hero-btns fade-in delay-4">
                     <a href="test-cases.html" class="btn"><i class="fas fa-table"></i> View All Test Suites (24)</a>
@@ -80,7 +87,7 @@
                 <div class="qa-telemetry-bar fade-in delay-4">
                     <a href="test-cases.html" class="telemetry-item">
                         <span class="telemetry-val">24</span>
-                        <span class="telemetry-lbl">Compiled Test Cases</span>
+                        <span class="telemetry-lbl">Public Test Cases</span>
                     </a>
                     <a href="test-cases.html#defects-view" class="telemetry-item">
                         <span class="telemetry-val">9</span>
@@ -149,7 +156,7 @@
                     <div class="about-stats">
                         <div class="stat-item">
                             <span class="counter" data-count="50">0</span><span class="plus">+</span>
-                            <p>Test Cases Designed</p>
+                            <p>Cases Designed (All Projects)</p>
                         </div>
                         <div class="stat-item">
                             <span class="counter" data-count="3">0</span><span class="plus">+</span>
@@ -190,7 +197,7 @@
                 <div class="spotlight-body">
                     <div class="spotlight-col">
                         <h4><i class="fas fa-info-circle"></i> About OptigoApps</h4>
-                        <p>OptigoApps (developed by Orail, Surat) builds cloud-based ERP, CRM, B2B/B2C web portals, and mobile applications (such as ExpressApp and Icatalog) tailored for jewellery manufacturing, wholesale trading, retail billing, inventory tracking, and real-time order workflows.</p>
+                        <p>OptigoApps (developed by Orail, Surat) builds cloud-based ERP, CRM, B2B/B2C web portals, and mobile applications (such as ExpressApp and iCatalog) tailored for jewellery manufacturing, wholesale trading, retail billing, inventory tracking, and real-time order workflows.</p>
                     </div>
                     <div class="spotlight-col">
                         <h4><i class="fas fa-check-double"></i> My Role &amp; QA Focus</h4>
@@ -333,6 +340,67 @@
                     <p class="skill-items">Analytical Thinking, Team Player, Problem-Solving</p>
                 </div>
             </div>
+
+            <!-- Recruiter-Focused QA Impact Pillars -->
+            <div class="qa-pillars-grid fade-in">
+                <div class="pillar-card">
+                    <span class="pillar-idx">01</span>
+                    <h3><i class="fas fa-bug"></i> Zero-Ambiguity Bug Reports</h3>
+                    <p>Repro steps, severity vs. priority, browser/device matrix, and exact API payloads so developers fix root causes on the first pass.</p>
+                </div>
+                <div class="pillar-card">
+                    <span class="pillar-idx">02</span>
+                    <h3><i class="fas fa-database"></i> API + Backend Verification</h3>
+                    <p>Beyond UI clicks: validating REST status codes, JWT auth, negative payloads in Postman, and data persistence in MySQL &amp; MongoDB.</p>
+                </div>
+                <div class="pillar-card">
+                    <span class="pillar-idx">03</span>
+                    <h3><i class="fas fa-rocket"></i> Release &amp; Cross-Browser QA</h3>
+                    <p>End-to-end regression checklists across Chrome, Firefox, Edge, Safari, and responsive viewports (<code>375px–1440px</code>) before every release.</p>
+                </div>
+            </div>
+
+            <!-- Honest Growth Track: Manual QA -> Automation Engineer -->
+            <div class="roadmap-card fade-in">
+                <div class="roadmap-head">
+                    <span class="chapter-eyebrow" style="margin:0;"><i class="fas fa-code-branch"></i> GROWTH TRACK</span>
+                    <h3>Transitioning Toward <span class="highlight">Automation Test Engineering</span></h3>
+                </div>
+                <div class="roadmap-cols">
+                    <div class="roadmap-col">
+                        <span class="roadmap-tag tag-now"><i class="fas fa-check-circle"></i> Production Ready Today</span>
+                        <ul>
+                            <li>Manual Testing, STLC/SDLC &amp; Agile Regression</li>
+                            <li>JIRA, MantisBT &amp; Structured Defect Life Cycle</li>
+                            <li>Postman API Testing (REST, JWT, Negative Cases)</li>
+                            <li>MySQL &amp; MongoDB Backend Verification</li>
+                            <li>Cross-Browser &amp; Responsive Web/App QA</li>
+                        </ul>
+                    </div>
+                    <div class="roadmap-col">
+                        <span class="roadmap-tag tag-next"><i class="fas fa-bolt"></i> Actively Building (Next)</span>
+                        <ul>
+                            <li>Playwright UI &amp; API Automation (TypeScript / JS)</li>
+                            <li>Page Object Model (POM) Test Architecture</li>
+                            <li>GitHub Actions CI/CD Automated Test Runs</li>
+                            <li>HTML / Allure Execution Reporting</li>
+                            <li>Data-Driven Negative &amp; Boundary Suites</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive 3D Coding Book / QA Playbook -->
+    <section id="coding-book" class="section">
+        <div class="container">
+            <div class="section-head-book">
+                <span class="chapter-eyebrow"><i class="fas fa-book"></i> CH 04 // Interactive Coding Book</span>
+                <h2 class="section-title">QA &amp; Automation Playbook</h2>
+                <p class="section-subtitle">Flip through my hands-on QA handbook — STLC blueprints, bug report templates, Postman assertions, Playwright starter specs, POM patterns, and SQL checks.</p>
+            </div>
+            <div id="codingBookMount"></div>
         </div>
     </section>
 
@@ -532,7 +600,7 @@
             <div class="qa-suite-banner">
                 <div>
                     <span class="mono-id">COMPLETE QA REPOSITORY</span>
-                    <h3>Want to inspect all 24 compiled Test Cases &amp; Live Audit Defect Reports?</h3>
+                    <h3>Want to inspect all 24 public Test Cases &amp; Live Audit Defect Reports?</h3>
                     <p>Filter by Project, Test Type, Priority, or Status — and export the entire test suite to CSV.</p>
                 </div>
                 <a href="test-cases.html" class="btn"><i class="fas fa-external-link-alt"></i> Open Full Test Suites Page</a>
@@ -692,7 +760,8 @@
                 
                 <div class="contact-info slide-in-left">
                     <h3>Get In Touch</h3>
-                    <p>Looking for a detail-oriented Manual Software Tester or QA Engineer? Reach out directly via email, phone, or LinkedIn!</p>
+                    <span class="availability-pill"><span class="live-dot"></span> Open to QA &amp; Junior Automation Opportunities</span>
+                    <p>Looking for a detail-oriented Software Tester, Manual QA Engineer, or an aspiring Automation QA? Reach out directly via email, phone, or LinkedIn!</p>
                     
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i>
@@ -833,9 +902,18 @@
                 </div>
                 <div class="resume-block">
                     <h4>TECHNICAL SKILLS</h4>
-                    <p><strong>Testing:</strong> Manual Testing, Test Case Design, Bug Reporting, Regression Testing, UAT, Functional, UI, Integration Testing</p>
+                    <p><strong>Testing:</strong> Manual Testing, Test Case Design, Bug Reporting, Functional Testing, UI Testing, Integration Testing, Regression Testing, UAT</p>
                     <p><strong>QA Tools &amp; Methods:</strong> JIRA, Postman (API Testing), MantisBT, SDLC, STLC, Agile/Scrum, Defect Life Cycle</p>
                     <p><strong>Tech &amp; DB:</strong> HTML5, CSS3, JavaScript, React.js, MySQL, MongoDB, Git, GitHub</p>
+                    <p><strong>Learning Next:</strong> Playwright (TypeScript/JS), Page Object Model (POM), GitHub Actions CI/CD</p>
+                </div>
+                <div class="resume-block">
+                    <h4>KEY QA PROJECTS</h4>
+                    <ul>
+                        <li><strong>DM-Lace Surat (Feb 2026):</strong> Cross-browser &amp; responsive UI QA across Chrome, Firefox, Edge, and Safari; Vercel build &amp; broken-link audits.</li>
+                        <li><strong>LPU Coin (Jan 2026):</strong> Functional, integration &amp; Postman REST API testing for dual-currency wallet, JWT auth, and sprint regression.</li>
+                        <li><strong>LPU Neural Hub (Nov 2025):</strong> End-to-end manual QA with 50+ test cases covering scheduling logic, clash detection, and live analytics accuracy.</li>
+                    </ul>
                 </div>
                 <div class="resume-block">
                     <h4>EDUCATION</h4>
@@ -860,5 +938,7 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="script.js"></script>
+    <script src="ai-fx.js"></script>
+    <script src="coding-book.js"></script>
 </body>
 </html>

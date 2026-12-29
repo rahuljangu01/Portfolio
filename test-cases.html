@@ -5,10 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QA Test Suites &amp; Defect Log | Rahul Jangu</title>
     <meta name="description" content="Compiled Manual Test Cases, API Test Scenarios, and Defect Reports by Rahul Jangu across DM-Lace Surat, LPU Coin, and LPU Neural Hub.">
+    <meta property="og:title" content="QA Test Suites &amp; Defect Log | Rahul Jangu">
+    <meta property="og:description" content="Inspect 24 structured test cases and 9 documented defects with search, filters, and CSV export.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0d' stroke='%2310b981' stroke-width='3'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='monospace' font-size='24' font-weight='700' fill='%2310b981'%3ETC%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme-3d.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -21,6 +26,7 @@
             <li><a href="index.html#home">Portfolio</a></li>
             <li><a href="index.html#experience">OptigoApps</a></li>
             <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="#coding-book">Playbook</a></li>
             <li><a href="test-cases.html" class="active">Test Suites</a></li>
             <li><a href="index.html#contact">Contact</a></li>
         </ul>
@@ -194,6 +200,18 @@
         </div>
     </div>
 
+    <!-- Interactive 3D Coding Book / QA Playbook -->
+    <section id="coding-book" class="section">
+        <div class="container">
+            <div class="section-head-book">
+                <span class="chapter-eyebrow"><i class="fas fa-book"></i> QA HANDBOOK // Interactive Coding Book</span>
+                <h2 class="section-title">QA &amp; Automation Playbook</h2>
+                <p class="section-subtitle">Open-book field notes with runnable-style examples — STLC checklists, JIRA templates, Postman tests, Playwright automation, POM, and SQL verification.</p>
+            </div>
+            <div id="codingBookMount"></div>
+        </div>
+    </section>
+
     <footer>
         <div class="footer-content">
             <div class="logo">Rahul<span>.</span>QA</div>
@@ -207,5 +225,7 @@
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="test-cases.js"></script>
+    <script src="ai-fx.js"></script>
+    <script src="coding-book.js"></script>
 </body>
 </html>

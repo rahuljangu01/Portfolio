@@ -411,17 +411,19 @@ document.addEventListener('DOMContentLoaded', () => {
         const noteEl = document.getElementById('apiAssertionNote');
 
         if (simulateDelay) {
-            respBox.textContent = '// Sending request to endpoint...';
+            respBox.classList.add('api-scanning');
+            respBox.textContent = '// AI Runner: Sending request to endpoint...';
             statusBadge.textContent = 'Running...';
             statusBadge.className = 'code-tag info';
             setTimeout(() => {
+                respBox.classList.remove('api-scanning');
                 statusBadge.textContent = s.status;
                 statusBadge.className = `code-tag ${s.statusClass}`;
                 timeBadge.textContent = s.time;
                 respBox.textContent = s.res;
                 noteEl.innerHTML = `<i class="fas fa-check-circle"></i> ${s.note}`;
                 showToast(`API Response: ${s.status} (${s.time})`);
-            }, 350);
+            }, 420);
         } else {
             statusBadge.textContent = s.status;
             statusBadge.className = `code-tag ${s.statusClass}`;
@@ -628,18 +630,5 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 15. Subtle 3D Tilt on Desktop Cards
-    if (window.innerWidth > 768) {
-        document.querySelectorAll('.project-card, .skill-card').forEach(card => {
-            card.addEventListener('mousemove', (e) => {
-                const rect = card.getBoundingClientRect();
-                const rotateX = ((e.clientY - rect.top) - rect.height / 2) / 24;
-                const rotateY = (rect.width / 2 - (e.clientX - rect.left)) / 24;
-                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-7px)`;
-            });
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
-            });
-        });
-    }
+    // 15. 3D Tilt & Spotlight handled cleanly by ai-fx.js
 });
